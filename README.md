@@ -9,7 +9,15 @@ Two questions guide my exploration of generative AI in SAP business processes.
 - Which decisions should an AI agent make, and which should require human approval?
 - How should a business process continue when an AI service is unavailable?
 
-## Featured project · [Mukti](https://github.com/rajendrakrishnapitta/mukti)
+## Featured projects
+
+### SAP HA Checks for AWS
+
+This Python tool checks high availability for SAP S/4HANA on Linux. It compares HANA System Replication roles with Pacemaker’s view, checks ASCS and ERS placement, and verifies that healthy SAP application servers span at least two AWS Availability Zones.
+
+It uses AWS Systems Manager to collect host data and produces HTML and JSON reports. An offline demo lets you explore a role swap, a replication problem, or missing monitoring data without connecting to AWS.
+
+### [Mukti](https://github.com/rajendrakrishnapitta/mukti)
 
 Mukti is a web app for exploring philosophy through guided reading, reflection, and AI conversations.
 
