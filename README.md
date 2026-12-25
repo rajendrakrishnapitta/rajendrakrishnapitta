@@ -11,7 +11,7 @@ Two questions guide my exploration of generative AI in SAP business processes.
 
 ## Featured projects
 
-### SAP HA Checks for AWS
+### [SAP HA Checks for AWS](https://github.com/rajendrakrishnapitta/sap-ha-checks-aws)
 
 This Python tool checks high availability for SAP S/4HANA on Linux. It compares HANA System Replication roles with Pacemaker’s view, checks ASCS and ERS placement, and verifies that healthy SAP application servers span at least two AWS Availability Zones.
 
