@@ -27,6 +27,13 @@ Mukti is a web app for exploring philosophy through guided reading, reflection, 
 
 ### [BTP Incident Lens](https://github.com/rajendrakrishnapitta/btp-incident-lens)
 
-This Node.js prototype helps SAP BTP operations teams investigate failed requests. It checks redacted logs against 22 error patterns, suggests what to verify next, and links each finding to an SAP reference.
+This Node.js toolkit helps SAP BTP teams investigate incidents and decide when a change needs human approval. The [offline walkthrough](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/Operations-Review.html) starts with a failed sales order and explores six phases.
 
-The offline demo includes five sample incidents. One shows how to distinguish a Cloud Connector access restriction from a CSRF validation failure when both return HTTP 403.
+1. **Triage** — Match redacted logs against 22 error patterns and check Cloud Foundry apps and SAP Integration Suite messages.
+2. **Readiness** — Check certificate expiry, compare destinations, and flag gaps in service entitlements and quota.
+3. **Correlation** — Match SAP Cloud ALM events to the affected service, problem area, and time window.
+4. **AI explanations** — Request a cited explanation through SAP AI Core’s generative AI hub, with a local fallback.
+5. **Retrieval-augmented generation (RAG)** — Retrieve relevant passages from approved SAP references and team runbooks.
+6. **Human-approved remediation** — Require separate requester and reviewer signatures before starting a designated, stopped Cloud Foundry app. The executor defaults to a dry run.
+
+The prototype passed 88 automated tests using synthetic cases and mocked SAP services. [Live tenant validation](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/docs/VALIDATION.md) is pending.
