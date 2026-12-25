@@ -1,6 +1,6 @@
 # Rajendra Krishna Pitta
 
-I’m a Technical Engagement Manager at SAP with a background in SAP Basis, cloud operations, and disaster recovery for SAP S/4HANA on AWS. I recently earned the **SAP Certified – Generative AI Developer** credential.
+I’m a Technical Engagement Manager at SAP with a background in SAP Basis, cloud operations, and disaster recovery for SAP S/4HANA on AWS. 
 
 ## Enterprise architecture interests
 
