@@ -24,3 +24,9 @@ Mukti is a web app for exploring philosophy through guided reading, reflection, 
 - **[AI dialogue](https://github.com/rajendrakrishnapitta/mukti/blob/main/api/chat.js)** — I updated the chat API to try another configured provider when a model is unavailable. The switch happens only before the response starts streaming.
 - **[Guided reading](https://github.com/rajendrakrishnapitta/mukti/blob/main/src/views/JourneyView.tsx)** — I built a React and TypeScript view that saves reading progress and reflection notes in the browser so readers can pick up where they left off.
 - **[Continuous integration](https://github.com/rajendrakrishnapitta/mukti/blob/main/.github/workflows/ci.yml)** — I added a GitHub Actions workflow that builds the app and checks that the philosopher profiles match the catalog on every push and pull request.
+
+### [BTP Incident Lens](https://github.com/rajendrakrishnapitta/btp-incident-lens)
+
+This Node.js prototype helps SAP BTP operations teams investigate failed requests. It checks redacted logs against 22 error patterns, suggests what to verify next, and links each finding to an SAP reference.
+
+The offline demo includes five sample incidents. One shows how to distinguish a Cloud Connector access restriction from a CSRF validation failure when both return HTTP 403.
