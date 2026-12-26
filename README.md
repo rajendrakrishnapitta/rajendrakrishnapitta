@@ -27,7 +27,7 @@ Mukti is a web app for exploring philosophy through guided reading, reflection, 
 
 ### [BTP Incident Lens](https://github.com/rajendrakrishnapitta/btp-incident-lens)
 
-This Node.js toolkit helps SAP BTP teams investigate incidents and decide when a change needs human approval. The [offline walkthrough](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/Operations-Review.html) starts with a failed sales order and explores six phases.
+This Node.js toolkit helps SAP BTP teams investigate incidents and decide when a change needs human approval. Try the [offline sales order walkthrough](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/Operations-Review.html) or [run nine incident scenarios on your laptop](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/START-HERE.md) without a BTP account.
 
 1. **Triage** — Match redacted logs against 22 error patterns and check Cloud Foundry apps and SAP Integration Suite messages.
 2. **Readiness** — Check certificate expiry, compare destinations, and flag gaps in service entitlements and quota.
@@ -35,5 +35,6 @@ This Node.js toolkit helps SAP BTP teams investigate incidents and decide when a
 4. **AI explanations** — Request a cited explanation through SAP AI Core’s generative AI hub, with a local fallback.
 5. **Retrieval-augmented generation (RAG)** — Retrieve relevant passages from approved SAP references and team runbooks.
 6. **Human-approved remediation** — Require separate requester and reviewer signatures before starting a designated, stopped Cloud Foundry app. The executor defaults to a dry run.
+7. **Local incident lab** — Run simulated SAP services with Docker Compose, compare a local Ollama summary with its sources, and practice approving or rejecting a mock app restart. PostgreSQL saves each drill. Keycloak sign-in is optional.
 
-The prototype passed 88 automated tests using synthetic cases and mocked SAP services. [Live tenant validation](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/docs/VALIDATION.md) is pending.
+All 106 automated tests passed. The lab services were tested locally outside Docker. Full Docker startup and [live SAP tenant validation](https://github.com/rajendrakrishnapitta/btp-incident-lens/blob/main/docs/VALIDATION.md) remain open.
